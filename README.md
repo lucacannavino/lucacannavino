@@ -19,7 +19,7 @@
   src="https://github.com/tuxarrr.png"
   width="130"
   height="130"
-  alt="tuxarr"
+  alt="lucacannavino"
 />
 
 <h2>tuxarr</h2>
@@ -45,7 +45,7 @@
 <img
   src="https://skillicons.dev/icons?i=postgres,python,rust,linux,git,ts,pytorch,bash,kubernetes,terraform&perline=5&theme=dark"
   width="390"
-  alt="Skills"
+  alt="Learning"
 />
 
 </div>
@@ -59,7 +59,7 @@
 <img
   src="./assets/htlstp-card.svg"
   width="100%"
-  alt="Currently Studying"
+  alt="Aiming to study at"
 />
 
 <br><br>
