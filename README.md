@@ -22,7 +22,7 @@
   alt="lucacannavino"
 />
 
-<h2>tuxarr</h2>
+<h2>lucacannavino</h2>
 
 <code>sudo pacman -S pronouns</code>
 
