@@ -1,0 +1,524 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="382" viewBox="0 0 1080 382" role="img" aria-labelledby="title description">
+  <title id="title">tuxarr · [CyberSecurity/Cloud/AI] - Student</title>
+  <desc id="description">sudo pacman -S pronouns. Location: somewhere. Currently studying at HTL St. Pölten. A small penguin watches a blue pixel snake on a frozen lake.</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="1080" height="382" rx="23"/>
+    </clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop offset="0%" stop-color="#62afed"/>
+      <stop offset="52%" stop-color="#bdeaff"/>
+      <stop offset="77%" stop-color="#ebfaff"/>
+      <stop offset="100%" stop-color="#e7f8ff"/>
+    </linearGradient>
+    <linearGradient id="shade" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3982ca"/>
+      <stop offset="80%" stop-color="#82c4ee"/>
+      <stop offset="100%" stop-color="#b3e2f9"/>
+    </linearGradient>
+    <linearGradient id="ice" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#f3fbff"/>
+      <stop offset="100%" stop-color="#b6e0fd"/>
+    </linearGradient>
+    <linearGradient id="shore" x2="0" y2="1">
+      <stop offset="0%" stop-color="#559dd1"/>
+      <stop offset="100%" stop-color="#88c2e9"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop offset="0%" stop-color="#75c3ef"/>
+      <stop offset="32%" stop-color="#b1e6ff"/>
+      <stop offset="100%" stop-color="#e6f9ff"/>
+    </linearGradient>
+    <linearGradient id="paper" x2="1" y2=".07">
+      <stop offset="0%" stop-color="#f7fcff"/>
+      <stop offset="34%" stop-color="#f5fbff"/>
+      <stop offset="41%" stop-color="#eef9ff" stop-opacity="0.96"/>
+      <stop offset="47%" stop-color="#eff9ff" stop-opacity="0.79"/>
+      <stop offset="60%" stop-color="#eaf8ff" stop-opacity="0.08"/>
+      <stop offset="69%" stop-color="#e7f8ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sunlight">
+      <stop stop-color="#fff"/>
+      <stop offset="100%" stop-color="#f6feff" stop-opacity="0"/>
+    </radialGradient>
+    <path id="glint" fill="currentColor" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10"/>
+    <path id="tiny" fill="currentColor" d="M0 0l6 19h-2l4 8h-3l5 8h-20l5-8h-3l4-8h-2Z"/>
+    <g id="fir1">
+      <path fill="currentColor" d="M-1 0h2v98h-2zM0 0L2 14l-3 -1l4 4L0 14L-3 18l3 -4l-4 1ZM0 2L5 22l-3 -1l4 4L0 22L-4 26l3 -4l-4 1ZM0 10L6 30l-3 -1l4 4L0 30L-6 34l3 -4l-4 1ZM0 18L6 38l-3 -1l4 4L0 38L-7 42l3 -4l-4 1ZM0 26L9 46l-3 -1l4 4L0 46L-11 50l3 -4l-4 1ZM0 34L9 54l-3 -1l4 4L0 54L-11 58l3 -4l-4 1ZM0 42L14 62l-3 -1l4 4L0 62L-14 66l3 -4l-4 1ZM0 50L14 70l-3 -1l4 4L0 70L-16 74l3 -4l-4 1ZM0 58L15 78l-3 -1l4 4L0 78L-16 82l3 -4l-4 1ZM0 66L19 86l-3 -1l4 4L0 86L-18 90l3 -4l-4 1Z"/>
+      <path fill="#e1f4ff" opacity=".8" d="M0 3L-4 15l2 -5l-1 3L0 9L0 12ZM0 11L-5 23l3 -5l-1 3L0 17L3 20ZM0 19L-7 31l5 -5l-1 3L0 25L4 28ZM0 27L-8 39l5 -5l-1 3L0 33L4 36ZM0 35L-12 47l8 -5l-1 3L0 41L7 44ZM0 43L-12 55l8 -5l-1 3L0 49L7 52ZM0 51L-15 63l10 -5l-1 3L0 57L12 60ZM0 59L-17 71l12 -5l-1 3L0 65L12 68ZM0 67L-17 79l12 -5l-1 3L0 73L13 76ZM0 75L-19 87l13 -5l-1 3L0 81L17 84Z"/>
+    </g>
+    <g id="fir2">
+      <path fill="currentColor" d="M-1 0h2v98h-2zM0 0L4 14l-3 -1l4 4L0 14L-4 18l3 -4l-4 1ZM0 4L5 24l-3 -1l4 4L0 24L-6 28l3 -4l-4 1ZM0 14L9 34l-3 -1l4 4L0 34L-11 38l3 -4l-4 1ZM0 24L12 44l-3 -1l4 4L0 44L-11 48l3 -4l-4 1ZM0 34L14 54l-3 -1l4 4L0 54L-15 58l3 -4l-4 1ZM0 44L17 64l-3 -1l4 4L0 64L-17 68l3 -4l-4 1ZM0 54L17 74l-3 -1l4 4L0 74L-19 78l3 -4l-4 1ZM0 64L22 84l-3 -1l4 4L0 84L-22 88l3 -4l-4 1Z"/>
+      <path fill="#e1f4ff" opacity=".8" d="M0 3L-5 15l3 -5l-1 3L0 9L2 12ZM0 13L-7 25l5 -5l-1 3L0 19L3 22ZM0 23L-12 35l8 -5l-1 3L0 29L7 32ZM0 33L-12 45l8 -5l-1 3L0 39L10 42ZM0 43L-16 55l11 -5l-1 3L0 49L12 52ZM0 53L-18 65l12 -5l-1 3L0 59L15 62ZM0 63L-20 75l14 -5l-1 3L0 69L15 72ZM0 73L-23 85l16 -5l-1 3L0 79L20 82Z"/>
+    </g>
+    <path id="bird" d="M0 0q6 -1 11 4q2 -6 11 -7q-8 3 -10 10Q6 1 0 0Z" fill="#356693"/>
+  </defs>
+  <style>
+    @keyframes slither {
+      0% {transform:translate(0px,0px); animation-timing-function:steps(6, end)}
+      12% {transform:translate(72px,0px); animation-timing-function:steps(2, end)}
+      16% {transform:translate(72px,-24px); animation-timing-function:steps(8, end)}
+      32% {transform:translate(168px,-24px); animation-timing-function:steps(2, end)}
+      36% {transform:translate(168px,0px); animation-timing-function:steps(7, end)}
+      50% {transform:translate(252px,0px); animation-timing-function:steps(2, end)}
+      54% {transform:translate(252px,24px); animation-timing-function:steps(10, end)}
+      74% {transform:translate(132px,24px); animation-timing-function:steps(1, end)}
+      76% {transform:translate(132px,12px); animation-timing-function:steps(11, end)}
+      98% {transform:translate(0px,12px); animation-timing-function:steps(1, end)}
+      100% {transform:translate(0,0)}
+    }
+    @keyframes snack {
+      0% {transform:translate(252px,0)}
+      28% {transform:translate(0,12px)}
+      76% {transform:translate(252px,0)}
+      100% {transform:translate(252px,0)}
+    }
+    @keyframes blink {
+      0%, 42%, 46%, 100% {transform:scaleY(1)}
+      43%, 45% {transform:scaleY(.28)}
+    }
+    @keyframes glimmer {
+      0%,100% {opacity:.85}
+      53% {opacity:.25}
+    }
+    .blink {transform-origin:13px 11px}
+    .crystal {transform:translate(252px,0)}
+    @media (prefers-reduced-motion:no-preference) {
+      .segment {animation:slither 9.25s linear infinite}
+      .crystal {animation:snack 9.25s step-end infinite}
+      .blink {animation:blink 5.7s ease-in-out infinite}
+      .cursor {animation:glimmer 2.4s ease-in-out infinite}
+    }
+    @keyframes flurry {
+      0% {transform:translate(6px,-18px);opacity:0}
+      28%, 61% {opacity:.85}
+      100% {transform:translate(-9px,22px);opacity:0}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .snow {animation:flurry 9.75s linear infinite}
+    }
+  </style>
+  <g clip-path="url(#frame)">
+    <g>
+      <!-- Alpine lake -->
+      <rect x="0" y="0" width="1080" height="382" fill="url(#sky)"/>
+      <circle cx="685" cy="109" r="169" fill="url(#sunlight)" opacity=".67"/>
+      <circle cx="685" cy="109" r="60" fill="none" stroke="#fff" stroke-opacity=".52"/>
+      <circle cx="685" cy="109" r="50" fill="#fff" opacity=".97"/>
+      <g fill="#fff" opacity=".65">
+        <path d="M353 126h274l-25 -5h-20q-6 -9 -19 -8q-8 -15 -33 -11q-21 -23 -51 -14q-15 4 -22 14q-33 -6 -51 14z"/>
+        <path d="M899 85h181v-52q-17 -2 -39 7q-12 8 -15 12q-23 -4 -38 12q-12 -1 -26 10h-23z"/>
+        <path d="M584 144l125 -3l-12 -4h-43l-26 4h-26zM864 96h134l-29 -6h-37l-12 -4l-20 6zM497 72h78l-22 -3h-39z"/>
+      </g>
+      <g color="#fff">
+        <use xlink:href="#glint" transform="translate(521 43) scale(1)"/>
+        <use xlink:href="#glint" transform="translate(624 89) scale(0.63)"/>
+        <use xlink:href="#glint" transform="translate(772 35) scale(0.75)"/>
+        <use xlink:href="#glint" transform="translate(965 46) scale(0.71)"/>
+        <use xlink:href="#glint" transform="translate(1004 103) scale(0.6)"/>
+        <use xlink:href="#glint" transform="translate(902 49) scale(0.52)"/>
+        <use xlink:href="#glint" transform="translate(597 22) scale(0.55)"/>
+        <use xlink:href="#glint" transform="translate(710 24) scale(0.29)"/>
+        <use xlink:href="#glint" transform="translate(497 159) scale(0.6)"/>
+      </g>
+      <use xlink:href="#bird" transform="translate(571 81) scale(0.85)"/>
+      <use xlink:href="#bird" transform="translate(600 67) scale(0.62)"/>
+      <use xlink:href="#bird" transform="translate(606 91) scale(0.45)"/>
+      <path fill="#d0edff" d="M262 214l80 -43l17 4l46 -40l19 9l21 -8l39 26l44 -40l22 21l18 1l60 36l85 -48l39 12l71 -18l42 35l94 -59l29 19l17 -2l75 41v115h-818z"/>
+      <path fill="#fff" d="M423 197l105 -75l28 24l12 -2l61 40l39 -21l19 21l-55 19l-84 -39l12 15l-31 -32l-11 24l-4 -9z"/>
+      <path fill="#95cdec" d="M263 244l115 -39l89 -17l31 -33l17 -4l13 -29l2 28l21 32l7 -1l47 36l74 -48l87 -33l160 51l44 -45l49 -13l61 -45v182h-817z"/>
+      <path fill="url(#ice)" d="M478 246l60 -39l30 -8l34 -33l17 2l12 -14l11 12l10 -8l26 -8l16 -17l18 2l28 -31l11 1l11 -14l16 -10l19 -25l12 14l10 -3l31 33l20 9l8 13l26 11l11 -10l15 -2l20 -17l15 19l15 5l11 17l26 8l17 24l16 6l30 25v64H478z"/>
+      <path fill="url(#shade)" d="M797 56l12 14l10 -3l31 33l20 9l8 13l26 11l20 30l-5 -2l30 43l-2 57h-204l30 -31l26 -59l-14 3l18 -25l-8 -19l15 9l-8 -34l11 5l-17 -32z"/>
+      <path fill="#c6e7ff" d="M797 56l-1 22l17 32l-11 -5l8 34l-15 -9l8 19l-18 25l14 -3l-34 51l-35 22l16 -30l23 -23l-5 1l22 -33l-5 -9l12 -25l-13 -21l8 -16l-14 6z"/>
+      <path fill="#619fdc" d="M778 81l-17 27l-19 9l-31 45l16 -13l15 -5l-34 41l-30 6l-17 19l28 -6l31 -22l29 -34l-5 -6l25 -32l-13 25l22 -35l-10 3z"/>
+      <path fill="#8bc3ee" d="M711 135l-17 -2l-16 17l-26 8l-10 8l-11 -12l10 19l19 -10l-10 15l31 -20l16 -19l-4 14zM736 203l36 -52l-7 5l16 -37l-19 24l-7 18l-37 43l18 -11z"/>
+      <path fill="#effaff" d="M819 67l31 33l20 9l8 13l26 11l17 31l-35 -27l-13 -4l-17 -18l-13 -4l11 15l-32 -36l22 15zM816 102l26 33l3 12l13 17l-27 -17zM798 190l14 -26l-1 8l15 -18l-6 26l-10 2l-41 49z"/>
+      <path fill="#448ace" d="M821 119l6 15l5 7l5 16l-12 -7zM841 122l16 14l22 42l-12 -12l-3 5zM813 211l47 -32l-4 13l13 -6l-3 27z"/>
+      <path fill="#80bdeb" d="M881 153l23 -20l11 -10l15 -2l20 -17l15 19l15 5l11 17l26 8l17 24l16 6l30 25v44H875l52 -66l-38 10l46 -44l11 -34z"/>
+      <path fill="#f3faff" d="M950 104l15 19l15 5l11 17l26 8l17 24l16 6l30 25v10l-66 -49l-32 -9l17 18l-25 -15l-12 -25l-5 11l-5 -29l-28 25l12 -18z"/>
+      <path fill="#bce2fa" d="M634 225l29 -14l31 -9l16 -11l33 -23l-25 34l-35 27l-31 7z"/>
+      <path fill="#8cc6ed" d="M387 208l54 -30l29 -15l22 23l24 -9l21 -19l34 32l13 1l44 30l9 23l-3 17H387z"/>
+      <path fill="#f5fbff" d="M453 190l17 -27l22 23l24 -9l21 -19l34 32l13 1l44 30l-53 -18l-19 -13l14 18l-15 -8l-19 -29l-45 26l-15 -12l-3 8l-7 -16z"/>
+      <path fill="url(#shore)" d="M387 192q75 -2 137 21t94 14q63 -13 104 5t120 -7q74 -31 139 -31t99 -39v118H387z"/>
+      <g color="#60a2d9">
+        <use xlink:href="#tiny" transform="translate(427 222) scale(0.49)"/>
+        <use xlink:href="#tiny" transform="translate(438 220) scale(0.51)"/>
+        <use xlink:href="#tiny" transform="translate(448 218) scale(0.54)"/>
+        <use xlink:href="#tiny" transform="translate(459 220) scale(0.4)"/>
+        <use xlink:href="#tiny" transform="translate(469 212) scale(0.57)"/>
+        <use xlink:href="#tiny" transform="translate(479 214) scale(0.43)"/>
+        <use xlink:href="#tiny" transform="translate(488 204) scale(0.66)"/>
+        <use xlink:href="#tiny" transform="translate(496 201) scale(0.69)"/>
+        <use xlink:href="#tiny" transform="translate(504 210) scale(0.4)"/>
+        <use xlink:href="#tiny" transform="translate(511 205) scale(0.51)"/>
+        <use xlink:href="#tiny" transform="translate(523 207) scale(0.46)"/>
+        <use xlink:href="#tiny" transform="translate(532 206) scale(0.51)"/>
+        <use xlink:href="#tiny" transform="translate(540 204) scale(0.6)"/>
+        <use xlink:href="#tiny" transform="translate(551 206) scale(0.6)"/>
+        <use xlink:href="#tiny" transform="translate(557 209) scale(0.57)"/>
+        <use xlink:href="#tiny" transform="translate(569 217) scale(0.43)"/>
+        <use xlink:href="#tiny" transform="translate(580 218) scale(0.49)"/>
+        <use xlink:href="#tiny" transform="translate(588 217) scale(0.54)"/>
+        <use xlink:href="#tiny" transform="translate(595 226) scale(0.34)"/>
+        <use xlink:href="#tiny" transform="translate(605 229) scale(0.29)"/>
+        <use xlink:href="#tiny" transform="translate(615 226) scale(0.37)"/>
+        <use xlink:href="#tiny" transform="translate(622 230) scale(0.26)"/>
+        <use xlink:href="#tiny" transform="translate(632 225) scale(0.34)"/>
+        <use xlink:href="#tiny" transform="translate(641 222) scale(0.4)"/>
+        <use xlink:href="#tiny" transform="translate(652 222) scale(0.31)"/>
+        <use xlink:href="#tiny" transform="translate(659 217) scale(0.4)"/>
+        <use xlink:href="#tiny" transform="translate(671 220) scale(0.23)"/>
+        <use xlink:href="#tiny" transform="translate(679 218) scale(0.23)"/>
+        <use xlink:href="#tiny" transform="translate(690 215) scale(0.26)"/>
+        <use xlink:href="#tiny" transform="translate(699 213) scale(0.29)"/>
+        <use xlink:href="#tiny" transform="translate(707 210) scale(0.37)"/>
+        <use xlink:href="#tiny" transform="translate(717 214) scale(0.26)"/>
+        <use xlink:href="#tiny" transform="translate(726 210) scale(0.43)"/>
+        <use xlink:href="#tiny" transform="translate(733 212) scale(0.4)"/>
+        <use xlink:href="#tiny" transform="translate(740 214) scale(0.37)"/>
+        <use xlink:href="#tiny" transform="translate(752 217) scale(0.37)"/>
+        <use xlink:href="#tiny" transform="translate(759 215) scale(0.49)"/>
+        <use xlink:href="#tiny" transform="translate(769 223) scale(0.34)"/>
+        <use xlink:href="#tiny" transform="translate(780 225) scale(0.34)"/>
+        <use xlink:href="#tiny" transform="translate(788 227) scale(0.29)"/>
+        <use xlink:href="#tiny" transform="translate(796 220) scale(0.46)"/>
+        <use xlink:href="#tiny" transform="translate(805 217) scale(0.49)"/>
+        <use xlink:href="#tiny" transform="translate(812 222) scale(0.31)"/>
+        <use xlink:href="#tiny" transform="translate(821 213) scale(0.49)"/>
+        <use xlink:href="#tiny" transform="translate(831 211) scale(0.43)"/>
+        <use xlink:href="#tiny" transform="translate(837 203) scale(0.6)"/>
+        <use xlink:href="#tiny" transform="translate(843 209) scale(0.34)"/>
+        <use xlink:href="#tiny" transform="translate(855 200) scale(0.46)"/>
+        <use xlink:href="#tiny" transform="translate(865 189) scale(0.63)"/>
+        <use xlink:href="#tiny" transform="translate(876 193) scale(0.4)"/>
+        <use xlink:href="#tiny" transform="translate(885 187) scale(0.51)"/>
+        <use xlink:href="#tiny" transform="translate(892 185) scale(0.51)"/>
+        <use xlink:href="#tiny" transform="translate(904 187) scale(0.4)"/>
+        <use xlink:href="#tiny" transform="translate(911 181) scale(0.54)"/>
+        <use xlink:href="#tiny" transform="translate(920 180) scale(0.57)"/>
+        <use xlink:href="#tiny" transform="translate(927 176) scale(0.71)"/>
+        <use xlink:href="#tiny" transform="translate(938 177) scale(0.69)"/>
+        <use xlink:href="#tiny" transform="translate(946 184) scale(0.51)"/>
+        <use xlink:href="#tiny" transform="translate(954 186) scale(0.49)"/>
+        <use xlink:href="#tiny" transform="translate(966 177) scale(0.74)"/>
+        <use xlink:href="#tiny" transform="translate(977 176) scale(0.77)"/>
+        <use xlink:href="#tiny" transform="translate(986 174) scale(0.8)"/>
+        <use xlink:href="#tiny" transform="translate(996 184) scale(0.46)"/>
+        <use xlink:href="#tiny" transform="translate(1005 172) scale(0.71)"/>
+        <use xlink:href="#tiny" transform="translate(1011 175) scale(0.57)"/>
+        <use xlink:href="#tiny" transform="translate(1020 170) scale(0.63)"/>
+        <use xlink:href="#tiny" transform="translate(1027 168) scale(0.6)"/>
+        <use xlink:href="#tiny" transform="translate(1035 165) scale(0.6)"/>
+        <use xlink:href="#tiny" transform="translate(1047 150) scale(0.86)"/>
+        <use xlink:href="#tiny" transform="translate(1057 152) scale(0.69)"/>
+        <use xlink:href="#tiny" transform="translate(1069 145) scale(0.77)"/>
+        <use xlink:href="#tiny" transform="translate(1078 138) scale(0.91)"/>
+      </g>
+      <path fill="#5092ca" d="M420 212Q601 252 720 238T917 207L1080 165V274H420z"/>
+      <g color="#3986bf">
+        <use xlink:href="#tiny" transform="translate(438 193) scale(1.09)"/>
+        <use xlink:href="#tiny" transform="translate(448 203) scale(0.86)"/>
+        <use xlink:href="#tiny" transform="translate(453 203) scale(0.86)"/>
+        <use xlink:href="#tiny" transform="translate(463 209) scale(0.74)"/>
+        <use xlink:href="#tiny" transform="translate(472 201) scale(1)"/>
+        <use xlink:href="#tiny" transform="translate(482 201) scale(1.03)"/>
+        <use xlink:href="#tiny" transform="translate(489 207) scale(0.89)"/>
+        <use xlink:href="#tiny" transform="translate(498 205) scale(1)"/>
+        <use xlink:href="#tiny" transform="translate(508 220) scale(0.6)"/>
+        <use xlink:href="#tiny" transform="translate(517 215) scale(0.77)"/>
+        <use xlink:href="#tiny" transform="translate(525 215) scale(0.8)"/>
+        <use xlink:href="#tiny" transform="translate(534 228) scale(0.49)"/>
+        <use xlink:href="#tiny" transform="translate(540 221) scale(0.69)"/>
+        <use xlink:href="#tiny" transform="translate(546 227) scale(0.54)"/>
+        <use xlink:href="#tiny" transform="translate(553 227) scale(0.57)"/>
+        <use xlink:href="#tiny" transform="translate(559 233) scale(0.43)"/>
+        <use xlink:href="#tiny" transform="translate(567 228) scale(0.6)"/>
+        <use xlink:href="#tiny" transform="translate(574 225) scale(0.71)"/>
+        <use xlink:href="#tiny" transform="translate(581 230) scale(0.6)"/>
+        <use xlink:href="#tiny" transform="translate(588 234) scale(0.51)"/>
+        <use xlink:href="#tiny" transform="translate(593 237) scale(0.46)"/>
+        <use xlink:href="#tiny" transform="translate(600 240) scale(0.4)"/>
+        <use xlink:href="#tiny" transform="translate(610 239) scale(0.46)"/>
+        <use xlink:href="#tiny" transform="translate(620 246) scale(0.31)"/>
+        <use xlink:href="#tiny" transform="translate(626 241) scale(0.49)"/>
+        <use xlink:href="#tiny" transform="translate(636 242) scale(0.49)"/>
+        <use xlink:href="#tiny" transform="translate(642 247) scale(0.37)"/>
+        <use xlink:href="#tiny" transform="translate(652 249) scale(0.34)"/>
+        <use xlink:href="#tiny" transform="translate(659 248) scale(0.4)"/>
+        <use xlink:href="#tiny" transform="translate(669 254) scale(0.29)"/>
+        <use xlink:href="#tiny" transform="translate(677 257) scale(0.23)"/>
+        <use xlink:href="#tiny" transform="translate(686 258) scale(0.23)"/>
+        <use xlink:href="#tiny" transform="translate(696 257) scale(0.29)"/>
+        <use xlink:href="#tiny" transform="translate(702 260) scale(0.23)"/>
+      </g>
+      <g color="#2d73ac">
+        <use xlink:href="#tiny" transform="translate(706 257) scale(0.29)"/>
+        <use xlink:href="#tiny" transform="translate(717 257) scale(0.23)"/>
+        <use xlink:href="#tiny" transform="translate(726 251) scale(0.37)"/>
+        <use xlink:href="#tiny" transform="translate(732 247) scale(0.46)"/>
+        <use xlink:href="#tiny" transform="translate(739 252) scale(0.29)"/>
+        <use xlink:href="#tiny" transform="translate(748 249) scale(0.31)"/>
+        <use xlink:href="#tiny" transform="translate(758 243) scale(0.46)"/>
+        <use xlink:href="#tiny" transform="translate(764 241) scale(0.49)"/>
+        <use xlink:href="#tiny" transform="translate(774 239) scale(0.49)"/>
+        <use xlink:href="#tiny" transform="translate(779 239) scale(0.46)"/>
+        <use xlink:href="#tiny" transform="translate(788 242) scale(0.34)"/>
+        <use xlink:href="#tiny" transform="translate(795 235) scale(0.51)"/>
+        <use xlink:href="#tiny" transform="translate(805 230) scale(0.6)"/>
+        <use xlink:href="#tiny" transform="translate(813 231) scale(0.54)"/>
+        <use xlink:href="#tiny" transform="translate(819 230) scale(0.54)"/>
+        <use xlink:href="#tiny" transform="translate(830 230) scale(0.49)"/>
+        <use xlink:href="#tiny" transform="translate(836 224) scale(0.63)"/>
+        <use xlink:href="#tiny" transform="translate(846 219) scale(0.71)"/>
+        <use xlink:href="#tiny" transform="translate(852 221) scale(0.63)"/>
+        <use xlink:href="#tiny" transform="translate(861 226) scale(0.46)"/>
+        <use xlink:href="#tiny" transform="translate(872 224) scale(0.46)"/>
+        <use xlink:href="#tiny" transform="translate(882 220) scale(0.54)"/>
+        <use xlink:href="#tiny" transform="translate(892 215) scale(0.63)"/>
+        <use xlink:href="#tiny" transform="translate(898 218) scale(0.51)"/>
+        <use xlink:href="#tiny" transform="translate(907 215) scale(0.57)"/>
+        <use xlink:href="#tiny" transform="translate(915 212) scale(0.6)"/>
+        <use xlink:href="#tiny" transform="translate(921 206) scale(0.74)"/>
+        <use xlink:href="#tiny" transform="translate(930 210) scale(0.6)"/>
+        <use xlink:href="#tiny" transform="translate(941 198) scale(0.89)"/>
+        <use xlink:href="#tiny" transform="translate(951 206) scale(0.63)"/>
+        <use xlink:href="#tiny" transform="translate(959 202) scale(0.69)"/>
+        <use xlink:href="#tiny" transform="translate(967 188) scale(1.06)"/>
+        <use xlink:href="#tiny" transform="translate(973 202) scale(0.63)"/>
+        <use xlink:href="#tiny" transform="translate(980 191) scale(0.91)"/>
+        <use xlink:href="#tiny" transform="translate(987 188) scale(0.97)"/>
+        <use xlink:href="#tiny" transform="translate(996 188) scale(0.91)"/>
+        <use xlink:href="#tiny" transform="translate(1002 179) scale(1.14)"/>
+        <use xlink:href="#tiny" transform="translate(1010 186) scale(0.91)"/>
+        <use xlink:href="#tiny" transform="translate(1018 174) scale(1.23)"/>
+        <use xlink:href="#tiny" transform="translate(1024 189) scale(0.77)"/>
+        <use xlink:href="#tiny" transform="translate(1031 188) scale(0.77)"/>
+        <use xlink:href="#tiny" transform="translate(1037 170) scale(1.26)"/>
+        <use xlink:href="#tiny" transform="translate(1045 187) scale(0.74)"/>
+        <use xlink:href="#tiny" transform="translate(1051 179) scale(0.94)"/>
+        <use xlink:href="#tiny" transform="translate(1061 175) scale(1)"/>
+        <use xlink:href="#tiny" transform="translate(1069 178) scale(0.89)"/>
+        <use xlink:href="#tiny" transform="translate(1079 173) scale(0.97)"/>
+      </g>
+      <path fill="#3986bf" d="M400 219L711 267v6H400z"/>
+      <path fill="#2d73ac" d="M680 270L1080 202V277H680z"/>
+      <path fill="#e1f6ff" d="M425 255Q566 247 688 268L790 256L1000 260V279H425Z"/>
+      <path fill="url(#lake)" d="M0 263H1080V382H0Z"/>
+      <path fill="#5aabe2" d="M693 264l180 -6l54 30l-98 -9l11 6l-120 -14l64 1zM208 263h456l-89 10l25 4l-143 16l-124 3z" opacity=".59"/>
+      <ellipse cx="663" cy="300" rx="118" ry="43" fill="url(#sunlight)" opacity=".88"/>
+      <g fill="#fff" opacity=".66">
+        <path d="M647 282h18v1ZM883 333h56v2ZM852 327h65v2ZM637 286h13v1ZM694 337h19v2ZM747 279h62v2ZM665 305h38v1ZM686 335h51v2ZM579 322h45v1ZM689 336h56v2ZM643 279h40v2ZM681 306h44v2ZM865 286h35v1ZM700 337h61v2ZM878 267h17v1ZM604 322h61v1ZM864 291h13v1ZM591 278h32v1ZM795 288h23v2ZM831 338h11v2ZM619 271h44v1ZM702 294h47v2ZM752 287h13v1ZM859 331h12v2ZM639 306h16v2ZM576 325h11v1ZM646 303h27v1ZM866 273h42v2ZM891 320h22v2ZM537 337h49v1ZM533 292h40v2ZM885 323h39v2ZM633 314h21v2ZM810 282h29v2ZM654 312h63v1ZM553 338h21v1ZM793 307h37v1ZM618 270h28v1ZM707 304h18v2ZM575 320h41v1ZM654 326h43v2ZM568 323h56v1ZM565 284h63v1Z"/>
+      </g>
+      <path fill="#fff" opacity=".8" d="M653 268h73l-45 2h-52zM629 279h123l-71 2h-57zM554 321l197 -1l-99 4z"/>
+      <path fill="#b4e1f8" d="M0 302l250 18l85 1l182 24l157 37H0Z"/>
+      <g color="#1d5b94">
+        <use xlink:href="#fir1" transform="translate(835 241) scale(0.24)"/>
+        <use xlink:href="#fir1" transform="translate(850 233) scale(0.28)"/>
+        <use xlink:href="#fir1" transform="translate(866 231) scale(0.27)"/>
+        <use xlink:href="#fir1" transform="translate(879 212) scale(0.44)"/>
+        <use xlink:href="#fir1" transform="translate(890 215) scale(0.39)"/>
+        <use xlink:href="#fir1" transform="translate(904 217) scale(0.33)"/>
+        <use xlink:href="#fir1" transform="translate(913 203) scale(0.46)"/>
+        <use xlink:href="#fir1" transform="translate(928 195) scale(0.51)"/>
+        <use xlink:href="#fir1" transform="translate(936 196) scale(0.48)"/>
+        <use xlink:href="#fir1" transform="translate(947 173) scale(0.7)"/>
+        <use xlink:href="#fir1" transform="translate(955 197) scale(0.43)"/>
+        <use xlink:href="#fir1" transform="translate(964 179) scale(0.6)"/>
+        <use xlink:href="#fir1" transform="translate(976 192) scale(0.44)"/>
+        <use xlink:href="#fir1" transform="translate(991 184) scale(0.49)"/>
+        <use xlink:href="#fir1" transform="translate(1007 160) scale(0.7)"/>
+        <use xlink:href="#fir1" transform="translate(1015 143) scale(0.86)"/>
+        <use xlink:href="#fir1" transform="translate(1024 157) scale(0.7)"/>
+        <use xlink:href="#fir1" transform="translate(1039 140) scale(0.84)"/>
+        <use xlink:href="#fir1" transform="translate(1053 159) scale(0.61)"/>
+        <use xlink:href="#fir1" transform="translate(1069 120) scale(0.98)"/>
+        <use xlink:href="#fir1" transform="translate(1084 107) scale(1.08)"/>
+        <use xlink:href="#fir1" transform="translate(1098 135) scale(0.76)"/>
+      </g>
+      <path fill="#2575ac" d="M787 274l99 -19l61 -6l133 -47v71l-196 7z"/>
+      <path fill="#d7f0ff" d="M784 274q54 -17 118 -16t178 -37v67z"/>
+      <path fill="#3c79ae" d="M846 291l48 -14l186 -36v65z"/>
+      <g color="#1c5786">
+        <use xlink:href="#fir2" transform="translate(942 215) scale(0.81)"/>
+      </g>
+      <g color="#1c5786">
+        <use xlink:href="#fir1" transform="translate(968 164) scale(1.3)"/>
+      </g>
+      <g color="#1c5786">
+        <use xlink:href="#fir2" transform="translate(996 213) scale(0.96)"/>
+      </g>
+      <g color="#123f6b">
+        <use xlink:href="#fir1" transform="translate(1028 98) scale(1.95)"/>
+      </g>
+      <g color="#123f6b">
+        <use xlink:href="#fir2" transform="translate(1068 123) scale(1.63)"/>
+      </g>
+      <g color="#123f6b">
+        <use xlink:href="#fir1" transform="translate(1080 45) scale(2.4)"/>
+      </g>
+      <path fill="#fff" d="M749 355Q848 336 917 301Q960 280 1014 279Q1042 280 1080 262V382H741Z"/>
+      <path fill="#bedffa" d="M773 350Q941 322 984 302Q1012 293 1080 290V382H770Z"/>
+      <path fill="#f8fdff" d="M641 382Q694 352 794 342Q905 323 974 318T1080 299V382Z"/>
+      <path fill="#cdeaff" d="M714 382Q790 350 902 345T1080 313V382Z"/>
+      <path fill="#effaff" d="M864 382Q948 349 1036 351L1080 349V382Z"/>
+      <g color="#fff" fill="#fff">
+        <use xlink:href="#glint" transform="translate(531 219) scale(0.75)"/>
+        <use xlink:href="#glint" transform="translate(648 207) scale(0.65)"/>
+        <use xlink:href="#glint" transform="translate(566 253) scale(0.46)"/>
+        <use xlink:href="#glint" transform="translate(747 255) scale(0.45)"/>
+        <use xlink:href="#glint" transform="translate(872 199) scale(0.54)"/>
+        <use xlink:href="#glint" transform="translate(960 224) scale(0.8)"/>
+        <use xlink:href="#glint" transform="translate(1007 273) scale(0.6)"/>
+        <use xlink:href="#glint" transform="translate(1046 164) scale(0.74)"/>
+        <use xlink:href="#glint" transform="translate(821 218) scale(0.63)"/>
+        <use xlink:href="#glint" transform="translate(798 282) scale(0.63)"/>
+        <use xlink:href="#glint" transform="translate(677 346) scale(0.63)"/>
+        <use xlink:href="#glint" transform="translate(924 168) scale(0.62)"/>
+        <use xlink:href="#glint" transform="translate(555 33) scale(0.52)"/>
+        <circle class="snow" cx="856" cy="56" r="1.2" style="animation-delay:-0s"/>
+        <circle class="snow" cx="575" cy="193" r="1.8" style="animation-delay:-0.75s"/>
+        <circle class="snow" cx="558" cy="132" r="1.4" style="animation-delay:-2.25s"/>
+        <circle class="snow" cx="541" cy="151" r="1.8" style="animation-delay:-3.75s"/>
+        <circle class="snow" cx="1069" cy="250" r="1.4" style="animation-delay:-5.25s"/>
+        <circle class="snow" cx="788" cy="132" r="1.2" style="animation-delay:-6s"/>
+        <circle class="snow" cx="1052" cy="34" r="1.8" style="animation-delay:-6.75s"/>
+        <circle class="snow" cx="1035" cy="293" r="1.4" style="animation-delay:-8.25s"/>
+        <circle class="snow" cx="754" cy="255" r="1.2" style="animation-delay:-9s"/>
+        <circle class="snow" cx="1018" cy="237" r="1.8" style="animation-delay:-0s"/>
+        <circle class="snow" cx="737" cy="239" r="2.1" style="animation-delay:-0.75s"/>
+        <circle class="snow" cx="1001" cy="261" r="1.4" style="animation-delay:-1.5s"/>
+        <circle class="snow" cx="703" cy="52" r="2.1" style="animation-delay:-3.75s"/>
+        <circle class="snow" cx="967" cy="154" r="1.4" style="animation-delay:-4.5s"/>
+        <circle class="snow" cx="686" cy="276" r="1.2" style="animation-delay:-5.25s"/>
+        <circle class="snow" cx="950" cy="23" r="1.8" style="animation-delay:-6s"/>
+        <circle class="snow" cx="669" cy="185" r="2.1" style="animation-delay:-6.75s"/>
+        <circle class="snow" cx="652" cy="174" r="1.2" style="animation-delay:-8.25s"/>
+        <circle class="snow" cx="916" cy="1" r="1.8" style="animation-delay:-9s"/>
+        <circle class="snow" cx="635" cy="243" r="2.1" style="animation-delay:-0s"/>
+        <circle class="snow" cx="899" cy="110" r="1.4" style="animation-delay:-0.75s"/>
+        <circle class="snow" cx="601" cy="226" r="2.1" style="animation-delay:-3s"/>
+        <circle class="snow" cx="865" cy="173" r="1.4" style="animation-delay:-3.75s"/>
+        <circle class="snow" cx="584" cy="140" r="1.2" style="animation-delay:-4.5s"/>
+        <circle class="snow" cx="848" cy="127" r="1.8" style="animation-delay:-5.25s"/>
+        <circle class="snow" cx="567" cy="134" r="2.1" style="animation-delay:-6s"/>
+        <circle class="snow" cx="831" cy="161" r="1.4" style="animation-delay:-6.75s"/>
+      </g>
+      <g transform="translate(845 214) scale(4)">
+        <ellipse cx="15.3" cy="31" rx="16.5" ry="1.7" fill="#4388c4" opacity=".29"/>
+        <g shape-rendering="crispEdges">
+          <!-- Dark silhouette, blue rim light and the two flippers. -->
+          <path fill="#102741" d="M10 0h8v1h3v1h2v2h1v2h1v8h-1v2h2v2h1v2h1v3h1v4h-3v-1h-2v2h-2v2H8v-1H6v-2H5v-2H4v1H1v-5h1v-3h1v-2h2v-3H4V6h1V4h1V2h2V1h2Z"/>
+          <path fill="#254870" d="M10 1h8v1h3v1h1v1h1v3h1v5h-2V8h-2V6h-3V5H9v2H7v5H5V6h1V4h1V3h2V2h1ZM2 21h1v-3h1v-1h1v3H4v2H3v2H2ZM24 17h1v2h1v2h1v2h1v3h-1v-1h-1v-2h-1v-2h-1Z"/>
+          <path fill="#47729b" d="M10 2h6v1h-6v1H8v1H7V4h1V3h2Z"/>
+          <path fill="#f9feff" d="M8 6h4v1h2V6h4v1h2v2h1v5h-1v2H7v-1H6V9h1V7h1ZM10 17h8v2h2v2h1v5h-1v2h-2v1H9v-1H8v-2H7v-6h1v-2h2Z"/>
+          <path fill="#c1e3f7" d="M18 7h1v1h1v1h1v5h-1v1h-3v-1h2V9h-1ZM8 18h11v1h1v2h1v5h-1v2h-2v1H9v-1h7v-1h2v-2h1v-3h-1v-2H8Z"/>
+          <path fill="#f39c36" d="M10 12h5v2h-1v1h-3v-1h-1Z"/>
+          <path fill="#ffcd75" d="M10 12h4v1h-4Z"/>
+          <g class="blink" fill="#0b203b">
+            <path d="M8 9h2v3H8ZM15 9h2v3h-2Z"/>
+            <path fill="#fff" d="M8 9h1v1H8ZM15 9h1v1h-1Z"/>
+          </g>
+          <path fill="#f8a891" d="M6 12h2v1H6ZM17 12h2v1h-2Z"/>
+          <!-- Woven scarf and fringe. -->
+          <path fill="#103863" d="M5 14h3v1h12v-1h4v4h-3v1h-1v4h-5v-4h-5v-1H5Z"/>
+          <path fill="#1167ca" d="M5 15h3v1h13v-1h3v2h-3v1h-2v4h-3v-4h-6v-1H5Z"/>
+          <path fill="#36bdfe" d="M5 15h3v1h13v-1h2v1h-2v1H8v-1H5ZM16 17h2v4h-2z"/>
+          <path fill="#beefff" d="M8 16h3v1H8ZM16 19h3v1h-3ZM16 22h1v1h-1ZM18 22h1v1h-1Z"/>
+          <path fill="#142d47" d="M5 27h6v1h1v3H3v-3h2ZM17 27h5v1h2v3H14v-2h1v-1h2Z"/>
+          <path fill="#f5a441" d="M5 28h5v1h1v1H4v-1h1ZM17 28h4v1h2v1h-8v-1h2Z"/>
+          <path fill="#ffd17d" d="M5 28h4v1H5ZM17 28h3v1h-3Z"/>
+        </g>
+      </g>
+      <!-- Each segment follows the same closed path, one grid step behind the next. -->
+      <g transform="translate(552 308)">
+        <g class="crystal">
+          <path fill="#0b5894" d="M6 -3l8 9l-8 9l-8 -9z"/>
+          <path fill="#3ec7ff" d="M6 -1l6 7l-6 7l-6 -7z"/>
+          <path fill="#fff" d="M6 -1v7H0Z"/>
+        </g>
+        <g class="segment" style="transform:translate(36px,0px);animation-delay:-0.555s">
+          <rect x="2" y="4" width="8" height="8" rx="2" fill="#457bc2" opacity=".28"/>
+          <rect x="2" y="2" width="8" height="8" rx="2" fill="#7bd6fc"/>
+          <path d="M4 4h4" stroke="#eefaff" opacity=".5"/>
+        </g>
+        <g class="segment" style="transform:translate(48px,0px);animation-delay:-0.74s">
+          <rect x="2" y="4" width="8" height="8" rx="2" fill="#457bc2" opacity=".28"/>
+          <rect x="2" y="2" width="8" height="8" rx="2" fill="#58c5f8"/>
+          <path d="M4 4h4" stroke="#eefaff" opacity=".5"/>
+        </g>
+        <g class="segment" style="transform:translate(60px,0px);animation-delay:-0.925s">
+          <rect x="0.5" y="2.5" width="11" height="11" rx="2" fill="#457bc2" opacity=".28"/>
+          <rect x="0.5" y="0.5" width="11" height="11" rx="2" fill="#41b4f1"/>
+          <path d="M2.5 2.5h7" stroke="#eefaff" opacity=".5"/>
+        </g>
+        <g class="segment" style="transform:translate(72px,0px);animation-delay:-1.11s">
+          <rect x="0.5" y="2.5" width="11" height="11" rx="2" fill="#457bc2" opacity=".28"/>
+          <rect x="0.5" y="0.5" width="11" height="11" rx="2" fill="#33a1f0"/>
+          <path d="M2.5 2.5h7" stroke="#eefaff" opacity=".5"/>
+        </g>
+        <g class="segment" style="transform:translate(72px,-12px);animation-delay:-1.295s">
+          <rect x="0.5" y="2.5" width="11" height="11" rx="2" fill="#457bc2" opacity=".28"/>
+          <rect x="0.5" y="0.5" width="11" height="11" rx="2" fill="#298ee9"/>
+          <path d="M2.5 2.5h7" stroke="#eefaff" opacity=".5"/>
+        </g>
+        <g class="segment" style="transform:translate(72px,-24px);animation-delay:-1.48s">
+          <rect x="0.5" y="2.5" width="11" height="11" rx="2" fill="#457bc2" opacity=".28"/>
+          <rect x="0.5" y="0.5" width="11" height="11" rx="2" fill="#1880de"/>
+          <path d="M2.5 2.5h7" stroke="#eefaff" opacity=".5"/>
+        </g>
+        <g class="segment" style="transform:translate(84px,-24px);animation-delay:-1.665s">
+          <rect x="0.5" y="2.5" width="11" height="11" rx="2" fill="#457bc2" opacity=".28"/>
+          <rect x="0.5" y="0.5" width="11" height="11" rx="2" fill="#0e6dc6"/>
+          <path d="M2.5 2.5h7" stroke="#eefaff" opacity=".5"/>
+        </g>
+        <g class="segment" style="transform:translate(96px,-24px);animation-delay:-1.85s">
+          <rect x="0.5" y="2.5" width="11" height="11" rx="2" fill="#457bc2" opacity=".28"/>
+          <rect x="0.5" y="0.5" width="11" height="11" rx="2" fill="#0e57ad"/>
+          <path d="M2.5 2.5h7" stroke="#eefaff" opacity=".5"/>
+        </g>
+        <g class="segment" style="transform:translate(108px,-24px);animation-delay:-2.035s">
+          <rect x="-0.5" y="1.5" width="13" height="13" rx="2" fill="#457bc2" opacity=".28"/>
+          <rect x="-0.5" y="-0.5" width="13" height="13" rx="2" fill="#0b448f"/>
+          <path d="M1.5 1.5h9" stroke="#eefaff" opacity=".5"/>
+          <path fill="white" d="M2 3h3v4H2ZM8 3h3v4H8Z"/>
+          <path fill="#0a2547" d="M3 4h2v2H3ZM9 4h2v2H9Z"/>
+        </g>
+      </g>
+    </g>
+    <rect width="1080" height="382" fill="url(#paper)"/>
+    <path fill="#fff" opacity=".8" d="M0 335Q167 367 346 357T671 382H0Z"/>
+    <path fill="#dbf0ff" opacity=".63" d="M0 369Q181 337 361 372Q422 381 526 382H0Z"/>
+    <g color="#7abde5">
+      <use xlink:href="#glint" transform="translate(457 76) scale(0.78)"/>
+      <use xlink:href="#glint" transform="translate(482 54) scale(0.43)"/>
+    </g>
+    <g transform="translate(60 0)" font-family="'Segoe UI',Helvetica,Arial,sans-serif" fill="#193958">
+      <g transform="translate(3 63)" stroke="#1875bd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M0 -7L7 0L0 7M11 7h8"/>
+      </g>
+      <text x="35" y="69" font-family="'Cascadia Mono',Consolas,'Liberation Mono',monospace" font-size="18.5" fill="#416583">sudo pacman -S pronouns</text>
+      <g fill="#102c4a" transform="translate(-2 100) scale(1.05)">
+        <path d="M12 16l18 -5v18h17v16H30v26q0 11 11 11l7 -1v15q-6 2 -14 2Q12 98 12 74V45H2V29h10Z"/>
+        <path d="M55 29h19v39q0 14 13 14q15 0 15 -18V29h19v67h-18v-9q-7 11 -23 11Q55 98 55 70Z"/>
+        <path d="M127 29h22l14 21l14 -21h21l-24 33l25 34h-22l-15 -22l-14 22h-22l25 -34Z"/>
+        <path fill-rule="evenodd" d="M249 37v-8h18v67h-18v-8q-8 10 -21 10q-31 0 -31 -35q0 -36 32 -36q12 0 20 10ZM232 44a17 18.5 0 1 0 .1 0Z"/>
+        <path id="letter-r" d="M279 29h18v12q6 -14 24 -13v19q-23 -2 -23 20v29h-19Z"/>
+        <use xlink:href="#letter-r" x="49"/>
+        <rect class="cursor" x="379" y="87" width="48" height="10" rx="1.5" fill="#1484e4"/>
+      </g>
+      <text x="1" y="252" font-size="24" font-weight="600" letter-spacing="-.3">[CyberSecurity/Cloud/AI] - Student</text>
+      <g transform="translate(1 294)" stroke="#2679b7" fill="none" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M19 9C19 15 11 22 11 22S3 15 3 9a8 8 0 0 1 16 0Z"/>
+        <circle cx="11" cy="9" r="2.7"/>
+        <path d="M163 2v19" stroke="#b5d3e6" stroke-width="1.5"/>
+        <path d="M186 8L199 2l13 6l-13 6Z M190 10v7q9 7 18 0v-7M212 8v9"/>
+      </g>
+      <g font-size="19" font-weight="500" fill="#355979">
+        <text x="33" y="312" textLength="100" lengthAdjust="spacingAndGlyphs">somewhere</text>
+        <text x="225" y="312" textLength="121" lengthAdjust="spacingAndGlyphs">HTL St. Pölten</text>
+      </g>
+    </g>
+  </g>
+  <rect x=".75" y=".75" width="1078.5" height="380.5" rx="22.25" fill="none" stroke="#7ab0d4" stroke-width="1.5" opacity=".43"/>
+</svg>
